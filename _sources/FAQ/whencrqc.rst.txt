@@ -15,3 +15,8 @@ The following resources provide assessments of the state of development a CRQC:
 *   Global Risk Institute, `Quantum Briefing: Recent Quantum-Computing Progress and its Implications for Cybersecurity <https://globalriskinstitute.org/publication/quantum-briefing-recent-quantum-computing-progress-and-its-implications-for-cybersecurity//>`_
 *   EvolutionQ, `The Quantum Threat Timeline: Why Organizations Must Act  <https://www.evolutionq.com/post/the-quantum-threat-timeline-why-organizations-must-act-now>`_
 *   Cloud Security Alliance, `Quantum-safe Security <https://cloudsecurityalliance.org/research/working-groups/quantum-safe-security>`_
+
+Besides cryptography, atomic modelling and chemical design where else is quantum computing going to make an impact?
+*******************************************************************************************************************
+
+*   `Biologists are learning to love quantum computers. Here’s why, 30 November 2026, <https://www.nature.com/articles/d41586-026-03882-7>`_
