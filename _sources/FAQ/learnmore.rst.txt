@@ -1,6 +1,19 @@
-Where can I learn more?
-***********************
+Where can I learn more about AI's impact on cryptography?
+*********************************************************
 
-Access to an internet search engine or a conversational AI will serve you well with queries such as "Where can I learn more about the threat of a cryptographically quantum computer?", "How should an enterprise approach migration to post-quantum cryptography?", "Where can i learn more about PQC?", etc.  One should cross-check and verify sources, be mindful of AI Overview responses and AI errors.  Refine how you search as you seek answers that fit your research goals and role. 
+`Anthropic’s bombshell cryptography breakthrough is kind of fine, actually, December 1, 2026,  <https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/`_
 
-If you have access to a chat based AI assistant, expand your knowledge baase by asking comparative, completeness, or what is missing questions like the following: "Does the following list include all the places I should inventory for cryptographic discovery and inventory: TLS/X.509 certificates in Load balancers, web servers, API gateways, kubernetes secrets, Windows certificate stores, PEM files, appliances; private keys and keystores in PEM/DER files, PKCS#12/PFX, JKS/JCEKS, TPMs, application config directories; KMS and HSM keys in Cloud KMS (AWS, Azure, GCP), on-premises HSMs, vaults; Protocols and cipher suites in TLS endpoints, IPsec/IKEv2 VPNs, SSH, internal service mesh; Libraries and code usage in OpenSSL, BoringSSL, Java JCA/JCE, .NET, Go crypto, vendored libraries, CI/CD dependencies; Signing infrastructure in code signing, firmware and software update signing, document signing, internal CAs	Algorithm, key size, validity, where the key lives, which artefacts depend on it; and Embedded and vendor cryptography in network appliances, OT devices, SaaS, and COTS software?"
+`Initial Assessment of Anthropic’s Findings on Lattice Cryptography <https://cirg.org/statements/1/`_
+
+Can AI break encryption?
+************************
+
+`Encryption Hasn’t Failed. So Why Does It Feel Like a Race to Break It? December 02, 2026, https://www.bitsight.com/blog/can-ai-break-encryption`_
+
+Which parts of a cryptographic system are under pressure from, AI cryptanalysis?
+********************************************************************************
+`AI Is Accelerating Cryptanalysis. Cryptography Must Learn to Adapt, September 11, 2026, https://digital.ai/catalyst-blog/ai-is-accelerating-cryptanalysis-cryptography-must-learn-to-adapt/`_
+
+
+
+
