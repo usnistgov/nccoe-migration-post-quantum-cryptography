@@ -31,6 +31,7 @@ Awareness and Preparation
 
 .. include:: /FAQ/whatispqc.rst
 .. include:: /FAQ/whatnccoepub.rst
+.. include:: /FAQ/nistpqcmigration.rst
 .. include:: /FAQ/whencrqc.rst
 .. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/mandates.rst
