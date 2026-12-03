@@ -21,7 +21,7 @@ This FAQ is not an exhaustive list and will be updated periodically.
 
 Please contribute to the FAQ by using `this form <https://forms.gle/2mQEe97LrG3P4vAN6>`_ to submit additional questions, answers, and suggestions.
 
-If you have anything to further discuss, please contact us at `<form action="mailto:applied-crypto-pqc@nist.gov>`_.
+If you have anything to further discuss, please contact us at `<fa href="mailto:applied-crypto-pqc@nist.gov"`_.
 
 **Last Updated:** December 3, 2026
 
