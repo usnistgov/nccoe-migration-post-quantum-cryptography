@@ -12,7 +12,7 @@ Can AI break encryption?
 
 Which parts of a cryptographic system are under pressure from, AI cryptanalysis?
 ********************************************************************************
-`AI Is Accelerating Cryptanalysis. Cryptography Must Learn to Adapt, September 11, 2026, https://digital.ai/catalyst-blog/ai-is-accelerating-cryptanalysis-cryptography-must-learn-to-adapt/>`__
+`AI Is Accelerating Cryptanalysis. Cryptography Must Learn to Adapt, September 11, 2026, <https://digital.ai/catalyst-blog/ai-is-accelerating-cryptanalysis-cryptography-must-learn-to-adapt/>`__
 
 
 
