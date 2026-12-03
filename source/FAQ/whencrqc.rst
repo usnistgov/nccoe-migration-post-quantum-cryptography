@@ -19,7 +19,7 @@ The following resources provide assessments of the state of development a CRQC:
 BONUS Knowledge: Besides cryptography, atomic modelling and chemical design where else is quantum computing going to make an impact?
 *******************************************************************************************************************
 
-*   `Biologists are learning to love quantum computers. Here’s why, 30 November 2026, <https://www.nature.com/articles/d41586-026-03882-7>`_
+*   `Biologists are learning to love quantum computers. Here’s why, 30 November 2026 <https://www.nature.com/articles/d41586-026-03882-7>`_
 
 BONUS Knowledge: What is Quantum Networking?
 ********************************************
