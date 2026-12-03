@@ -8,11 +8,11 @@ Where can I learn more about AI's impact on cryptography?
 Can AI break encryption?
 ************************
 
-`Encryption Hasn’t Failed. So Why Does It Feel Like a Race to Break It? December 02, 2026, https://www.bitsight.com/blog/can-ai-break-encryption>`_
+`Encryption Hasn’t Failed. So Why Does It Feel Like a Race to Break It? December 02, 2026, <https://www.bitsight.com/blog/can-ai-break-encryption>`_
 
 Which parts of a cryptographic system are under pressure from, AI cryptanalysis?
 ********************************************************************************
-`AI Is Accelerating Cryptanalysis. Cryptography Must Learn to Adapt, September 11, 2026, <https://digital.ai/catalyst-blog/ai-is-accelerating-cryptanalysis-cryptography-must-learn-to-adapt/>`__
+`AI Is Accelerating Cryptanalysis. Cryptography Must Learn to Adapt, September 11, 2026, <https://digital.ai/catalyst-blog/ai-is-accelerating-cryptanalysis-cryptography-must-learn-to-adapt/>`_
 
 
 
