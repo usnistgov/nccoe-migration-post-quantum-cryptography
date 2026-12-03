@@ -24,7 +24,7 @@ BONUS Knowledge: Besides cryptography, atomic modelling and chemical design wher
 BONUS Knowledge: What is Quantum Networking?
 ********************************************
 
-*   `Quantum Networking Explained <https://www.nist.gov/quantum-information-science/quantum-networking-explained>`_  Scroll down to the section titled `Securing the most sensitive data <https://www.nist.gov/quantum-information-science/quantum-networking-explained#securing-the-most-sensitive-data>git`_
+*   `Quantum Networking Explained <https://www.nist.gov/quantum-information-science/quantum-networking-explained>`_ Scroll down to the section titled `Securing the most sensitive data <https://www.nist.gov/quantum-information-science/quantum-networking-explained#securing-the-most-sensitive-data>`_
 
 BONUS Knowledge: What is Quantum Sensing?
 *****************************************
