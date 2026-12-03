@@ -40,13 +40,14 @@ Awareness and Preparation
 .. include:: /FAQ/mappings.rst
 .. include:: /FAQ/whatlanguage.rst
 .. include:: /FAQ/learnmore.rst
+.. include:: /FAQ/changedtarget.rst
 .. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/impactofcrqc.rst
 .. include:: /FAQ/whatsectorresources.rstgit
 .. include:: /FAQ/exercises.rst
 .. include:: /FAQ/debt.rst
 .. include:: /FAQ/customermodel.rst
-.. include:: /FAQ/multiyearupgrade.rst
+.. include:: /FAQ/framedforceos.rst
 .. include:: /FAQ/denialofmigration.rst
 .. include:: /FAQ/listsofsupport.rst
 
@@ -67,6 +68,7 @@ Risk Assessment and Planning
 -------------------------------
 
 .. include:: /FAQ/whenstart.rst
+.. include:: /FAQ/changedtarget.rst
 .. include:: /FAQ/environmentreact.rst
 .. include:: /FAQ/methodologies.rst
 .. include:: /FAQ/whattimeline.rst
@@ -75,7 +77,6 @@ Risk Assessment and Planning
 .. include:: /FAQ/freescanner.rst
 .. include:: /FAQ/readinesssurveys.rst
 .. include:: /FAQ/industrynewsletters.rst
-.. include:: /FAQ/changedtarget.rst
 
 -------------------------------
 Migration Execution
