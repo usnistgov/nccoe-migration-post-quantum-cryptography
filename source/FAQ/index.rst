@@ -87,16 +87,15 @@ Migration Execution
 -------------------------------
 
 .. include:: /FAQ/whatguidance.rst
-.. include:: /FAQ/whatnccoepub.rst
 .. include:: /FAQ/whatpiv.rst
-.. include:: /FAQ/impactofcrqc.rst
+.. include:: /FAQ/guidanceforengineers.rst
 .. include:: /FAQ/tlsguidance.rst
 .. include:: /FAQ/whatposts.rst
 .. include:: /FAQ/listsofsupport.rst
-.. include:: /FAQ/freeonline.rst
+.. include:: /FAQ/migexpqctoday.rst
 .. include:: /FAQ/embeddedpqc.rst
 .. include:: /FAQ/whatishsm.rst
-.. include:: /FAQ/customermodel.rst
+.. include:: /FAQ/customerledmodel.rst
 .. include:: /FAQ/checkbrowser.rst
 .. include:: /FAQ/faqopenssh.rst
 .. include:: /FAQ/allinone.rst
@@ -111,13 +110,14 @@ Migration Testing
 
 .. include:: /FAQ/postquantumauthentication.rst
 .. include:: /FAQ/performanceprice.rst
+.. include:: /FAQ/ietf_projects_repository.rst
 .. include:: /FAQ/spiqeworkshop.rst
 .. include:: /FAQ/httpssecurecerts.rst
 .. include:: /FAQ/benchmarkinternet.rst
 .. include:: /FAQ/experimentation.rst
 .. include:: /FAQ/benchmarkarch.rst
 .. include:: /FAQ/federalreadiness.rst
-.. include:: /FAQ/freeonline.rstgit 
+.. include:: /FAQ/migtestpqctoday.rst add m 
 
 -------------------------------
 Validation and Monitoring
