@@ -31,12 +31,12 @@ Awareness and Preparation
 
 .. include:: /FAQ/whatispqc.rst
 .. include:: /FAQ/whatnccoepub.rst
-.. include:: /FAQ/nistpqcmigration.rst
 .. include:: /FAQ/mandates.rst
 .. include:: /FAQ/learnmore.rst
 .. include:: /FAQ/changedtarget.rst
 .. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/whatcryptoagility.rst
+.. include:: /FAQ/nistpqcmigration.rst
 .. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/harvestnow.rst
 .. include:: /FAQ/whencrqc.rst
@@ -106,6 +106,7 @@ Migration Execution
 Migration Testing
 -------------------------------
 
+.. include:: /FAQ/postquantumauthentication.rst
 .. include:: /FAQ/performanceprice.rst
 .. include:: /FAQ/spiqeworkshop.rst
 .. include:: /FAQ/httpssecurecerts.rst
