@@ -9,7 +9,7 @@ The National Institute of Standards and Technology \(NIST\) is leading global ef
 
 `NIST Statement on Implications of Recent Research on Cryptographic Security <https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security>`_ December 3, 2026
 
-*Post-quantum cryptography (PQC) does not require quantum machines; it runs directly on standard, classical silicon architectures such as semiconductor platforms, Von Neumann architectures, CPU and GPU architectures, binary computing systems, general-purpose instruction set architectures, deterministic, binary microarchitectures, binary computer fabrics, mainstream commercial compute platformsm, etc.*
+*Post-quantum cryptography (PQC) does not require quantum machines; PQC algorithms are used standard, classical silicon architectures such as semiconductor platforms, Von Neumann architectures, CPU and GPU architectures, binary computing systems, general-purpose instruction set architectures, deterministic, binary microarchitectures, binary computer fabrics, mainstream commercial compute platformsm, etc.*
 
 **Additional Resource:** NIST's `What Is Post-Quantum Cryptography? <https://www.nist.gov/cybersecurity/what-post-quantum-cryptography>`_ webpage
 
