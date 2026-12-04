@@ -78,7 +78,7 @@ Risk Assessment and Planning
 .. include:: 'FAQ/tabeltop.rst
 .. include:: /FAQ/freescanner.rst
 .. include:: /FAQ/readinesssurveys.rst
-.. include:: /FAQ/industrynewsletters.rst
+.. include:: /FAQ/industrynews.rst
 
 -------------------------------
 Migration Execution
