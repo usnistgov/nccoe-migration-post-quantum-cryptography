@@ -49,7 +49,6 @@ Awareness and Preparation
 .. include:: /FAQ/debt.rst
 .. include:: /FAQ/customermodel.rst
 .. include:: /FAQ/framedforceos.rst
-.. include:: /FAQ/denialofmigration.rst
 .. include:: /FAQ/listsofsupport.rst
 
 -------------------------------

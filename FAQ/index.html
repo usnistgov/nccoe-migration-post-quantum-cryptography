@@ -333,7 +333,6 @@
 <li><a class="reference internal" href="#what-is-cryptographic-debt-and-why-does-it-matter">What is “cryptographic debt” and why does it matter?</a></li>
 <li><a class="reference internal" href="#has-anyone-outlined-a-practical-customer-led-operating-model-for-managing-cryptographic-posture">Has anyone outlined a practical customer-led operating model for managing cryptographic posture?</a></li>
 <li><a class="reference internal" href="#who-has-framed-the-migration-to-pqc-challenge-for-executive-leaders">Who has framed the migration to PQC challenge for executive leaders?</a></li>
-<li><a class="reference internal" href="#what-is-the-real-threat">What is the real threat?</a></li>
 <li><a class="reference internal" href="#are-there-lists-of-software-applications-libraries-and-hardware-that-include-support-for-post-quantum-cryptography">Are there lists of software applications, libraries, and hardware that include support for post-quantum cryptography?</a></li>
 </ul>
 </li>
@@ -670,13 +669,10 @@ The aim of PQC is to develop encryption algorithms that remain secure against th
 </section>
 <section id="who-has-framed-the-migration-to-pqc-challenge-for-executive-leaders">
 <h3>Who has framed the migration to PQC challenge for executive leaders?<a class="headerlink" href="#who-has-framed-the-migration-to-pqc-challenge-for-executive-leaders" title="Link to this heading"></a></h3>
+<p>Michael Osborne’s <a class="reference external" href="https://www.linkedin.com/pulse/denial-pqc-migration-attacks-michael-osborne-d2vde/?trackingId=c5qncCQwtquq7RcLQ6J2lw%3D%3D">Denial of PQC Migration Attacks</a> article (February 25, 2026) offers one perspective.</p>
 <p>Deloitte’s <a class="reference external" href="https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2026/deloitte-cryptographic-resilience-community.pdf">Cryptographic Resilience Community Profile</a></p>
 <p>Meta Engineering’s <a class="reference external" href="https://engineering.fb.com/2026/04/16/security/post-quantum-cryptography-migration-at-meta-framework-lessons-and-takeaways/">Post-Quantum Cryptography Migration at Meta: Framework, Lessons, and Takeaways</a> article.</p>
 <p>Cloudflares’s <a class="reference external" href="https://blog.cloudflare.com/project-quantum-leap/">Project Quantum Leap: Cloudflare will be fully post-quantum in 2027, December 3, 2026,</a> article.</p>
-</section>
-<section id="what-is-the-real-threat">
-<h3>What is the real threat?<a class="headerlink" href="#what-is-the-real-threat" title="Link to this heading"></a></h3>
-<p>Michael Osborne’s <a class="reference external" href="https://www.linkedin.com/pulse/denial-pqc-migration-attacks-michael-osborne-d2vde/?trackingId=c5qncCQwtquq7RcLQ6J2lw%3D%3D">Denial of PQC Migration Attacks</a> article (February 25, 2026) offers one perspective.</p>
 </section>
 <section id="are-there-lists-of-software-applications-libraries-and-hardware-that-include-support-for-post-quantum-cryptography">
 <h3>Are there lists of software applications, libraries, and hardware that include support for post-quantum cryptography?<a class="headerlink" href="#are-there-lists-of-software-applications-libraries-and-hardware-that-include-support-for-post-quantum-cryptography" title="Link to this heading"></a></h3>
@@ -776,6 +772,7 @@ Internal CA logs provide an authoritative ledger of internal trust issuance.</p>
 <li><p><a class="reference external" href="https://github.com/cbomkit/sonar-cryptography">SonarQube Plugin that detects cryptographic assets in source code and generates CBOM</a></p></li>
 <li><p><a class="reference external" href="https://github.com/cbomkit/cbomkit">A toolset for dealing with Cryptography Bill of Materials (CBOM)</a></p></li>
 <li><p><a class="reference external" href="https://github.com/CipherIQ/cbom-generator">Cryptographic asset discovery and PQC readiness scanner with CycloneDX CBOM output</a></p></li>
+<li><p><a class="reference external" href="https://github.com/Nagi77s/Ianus">Zero-dependency C99 scanner for quantum-vulnerable crypto in C/C++ code and binaries. CycloneDX CBOM + SARIF</a></p></li>
 </ul>
 <p>Commercial products are often described as Automated Discovery and Inventory tools. If you are aleady operating continuous diagnostics and monitoring tools in your enterprise, consider asking your current tool providers if their tool can be leveraged for disocvery and inventory of crytography algorithms in use, communication protocols and services that use cryptography, cryptographic keys, certificates and certificate chains, systems, applications, or components that depend on cryptography, data protected by cryptography, cryptographic libraries, cryptographic parameters such as key lengths and operational modes, hardware roots of trust such as hardware security modules (HSMs), TPMs, smart cards, and secure enclaves hosting keys or offloading operations, etc.</p>
 </section>
