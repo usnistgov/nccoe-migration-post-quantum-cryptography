@@ -4,9 +4,9 @@ Who has published timelines for milestones and deadlines for migration to post-q
 
 The following resources give information related to timelines and milestones for migrating to PQC:
 
-*   NIST, `IR 8547 (Initial Public Draft) Transition to Post-Quantum Cryptography Standards <https://csrc.nist.gov/pubs/ir/8547/final>`_ 
+*   NIST, `IR 8547 Transition to Post-Quantum Cryptography Standards <https://csrc.nist.gov/pubs/ir/8547/final>`_ October 2026
 
-*   NSA, `The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ <https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF>`_ 
+*   NSA, `The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ <https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF>`_ October 2026
 
 *   The United Kingdom's National Cyber Security Center, `Timelines for migration to post-quantum cryptography <https://www.ncsc.gov.uk/guidance/pqc-migration-timelines>`_ 
 
