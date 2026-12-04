@@ -61,8 +61,6 @@ Discovery and Inventory
 .. include:: /FAQ/toolstostart.rst
 .. include:: /FAQ/cbom.rst
 .. include:: /FAQ/freeutilities.rst
-.. include:: /FAQ/discovercipher.rst
-
 
 -------------------------------
 Risk Assessment and Planning
