@@ -340,6 +340,7 @@
 <li><a class="reference internal" href="#discovery-and-inventory">Discovery and Inventory</a><ul>
 <li><a class="reference internal" href="#what-is-a-cryptographic-inventory">What is a cryptographic inventory?</a></li>
 <li><a class="reference internal" href="#how-can-audit-logs-help-with-cryptographic-discovery-and-inventory">How can audit logs help with cryptographic discovery and inventory?</a></li>
+<li><a class="reference internal" href="#which-products-in-the-april-2025-cdm-approved-products-list-apl-in-gsa-contract-47qswa18d008f-support-cryptographic-discovery-inventory">Which products in the April 2025 CDM Approved Products List (APL) in GSA contract 47QSWA18D008F support Cryptographic Discovery &amp; Inventory?</a></li>
 <li><a class="reference internal" href="#what-are-some-existing-open-source-tools-that-can-be-used-for-cryptographic-inventorying">What are some existing open source tools that can be used for cryptographic inventorying?</a><ul>
 <li><a class="reference internal" href="#open-source-tools">Open source tools</a></li>
 </ul>
@@ -715,27 +716,51 @@ The aim of PQC is to develop encryption algorithms that remain secure against th
 <p>By mining logs already flowing into your SIEM or centralized log storage, you can extract cryptographic inventory across five main log sources:</p>
 <p>1. Cloud Control Plane &amp; KMS Audit Logs
 Cloud providers log every cryptographic API call, key creation, and certificate deployment.</p>
-<p>Key Management Service (KMS) Logs: Cloud Audit Logs identify which applications and service accounts call specific customer-managed keys (CMKs). They expose key IDs, key specs (e.g., RSA_2048, ECC_NIST_P256, SYMMETRIC_DEFAULT), and usage frequency—helping separate active keys from orphaned ones.</p>
+<blockquote>
+<div><p>Key Management Service (KMS) Logs: Cloud Audit Logs identify which applications and service accounts call specific customer-managed keys (CMKs). They expose key IDs, key specs (e.g., RSA_2048, ECC_NIST_P256, SYMMETRIC_DEFAULT), and usage frequency—helping separate active keys from orphaned ones.</p>
 <p>Managed Certificate Logs: Control plane logs record issuance, renewal, and attachment events for managed certificates, mapping certificates directly to load balancers, API gateways, and CDNs.</p>
+</div></blockquote>
 <p>2. Network, Proxy &amp; Load Balancer Logs
 Perimeter and internal traffic logs capture protocol negotiations during live connections.</p>
-<p>TLS Handshake &amp; Access Logs: Reverse proxies, load balancers, and Next-Generation Firewalls can log negotiated TLS versions (TLSv1.2, TLSv1.3), cipher suites (ECDHE-RSA-AES128-GCM-SHA256), and client/server certificate metadata (Serial Number, Subject DN, Issuer).</p>
+<blockquote>
+<div><p>TLS Handshake &amp; Access Logs: Reverse proxies, load balancers, and Next-Generation Firewalls can log negotiated TLS versions (TLSv1.2, TLSv1.3), cipher suites (ECDHE-RSA-AES128-GCM-SHA256), and client/server certificate metadata (Serial Number, Subject DN, Issuer).</p>
 <p>Network Security Monitoring (NSM) Logs: Sensors parse passive wire traffic and emit structured records containing certificate fingerprints, key lengths, signature algorithms, and SSH host key algorithms (ssh-rsa, ssh-ed25519) without requiring endpoint agents.</p>
+</div></blockquote>
 <p>3. Operating System &amp; Endpoint Audit Logs
 Native OS auditing records local certificate access, SSH authentication, and cryptographic library loading.</p>
-<p>Windows Event Logs:</p>
-<p>CAPI2 Operational Logs (Microsoft-Windows-CAPI2/Operational): Record certificate chain building, validation failures, and private key usage across Windows services and IIS.</p>
+<blockquote>
+<div><p>Windows Event Logs:</p>
+<blockquote>
+<div><p>CAPI2 Operational Logs (Microsoft-Windows-CAPI2/Operational): Record certificate chain building, validation failures, and private key usage across Windows services and IIS.</p>
 <p>Security &amp; Sysmon Logs: Event ID 4624/4648 (logon protocols/Kerberos encryption types like RC4 vs. AES256) and Sysmon Event ID 7 (Image Loaded) reveal when processes load cryptographic libraries (schannel.dll, bcrypt.dll, ncrypt.dll).</p>
+</div></blockquote>
 <p>Linux Auditd &amp; Auth Logs:</p>
-<p>auditd file-watch rules on /etc/ssl, /etc/pki, and /etc/ssh capture which processes read private keys or certificate bundles.</p>
+<blockquote>
+<div><p>auditd file-watch rules on /etc/ssl, /etc/pki, and /etc/ssh capture which processes read private keys or certificate bundles.</p>
 <p>/var/log/auth.log or /var/log/secure record SSH key exchanges, accepted public key types, and deprecated algorithm warnings.</p>
+</div></blockquote>
+</div></blockquote>
 <p>4. Identity Provider (IdP) &amp; Authentication Logs
 Authentication logs expose the cryptography securing federated access and token signing.</p>
-<p>SSO &amp; Federation Logs: Logs record SAML assertion signing algorithms (rsa-sha1 vs. rsa-sha256), OIDC/JWT signing keys (kid headers and algorithms like RS256 or ES256), and certificate rollover events.</p>
+<blockquote>
+<div><p>SSO &amp; Federation Logs: Logs record SAML assertion signing algorithms (rsa-sha1 vs. rsa-sha256), OIDC/JWT signing keys (kid headers and algorithms like RS256 or ES256), and certificate rollover events.</p>
 <p>Active Directory &amp; Kerberos Logs: Domain Controller security logs (Event ID 4768, 4769) display Kerberos ticket encryption types (0x17 for weak RC4-HMAC vs. 0x12 for AES256-CTS-HMAC-SHA1-96), pinpointing legacy service accounts still relying on weak symmetric cryptography.</p>
+</div></blockquote>
 <p>5. PKI &amp; Certificate Authority (CA) Audit Logs
 Internal CA logs provide an authoritative ledger of internal trust issuance.</p>
-<p>AD CS &amp; Vault Audit Logs: Active Directory Certificate Services audit events (Event IDs 4886, 4887, 4898) and HashiCorp Vault PKI audit devices log every Certificate Signing Request (CSR) processed—capturing requester identity, requested Subject Alternative Names (SANs), key length, and signature algorithm.</p>
+<blockquote>
+<div><p>AD CS &amp; Vault Audit Logs: Active Directory Certificate Services audit events (Event IDs 4886, 4887, 4898) and HashiCorp Vault PKI audit devices log every Certificate Signing Request (CSR) processed—capturing requester identity, requested Subject Alternative Names (SANs), key length, and signature algorithm.</p>
+</div></blockquote>
+</section>
+<section id="which-products-in-the-april-2025-cdm-approved-products-list-apl-in-gsa-contract-47qswa18d008f-support-cryptographic-discovery-inventory">
+<h3>Which products in the <a class="reference external" href="https://www.cisa.gov/sites/default/files/2025-05/April_2025_APL_4.23.25.xlsx">April 2025 CDM Approved Products List (APL)</a> in GSA contract 47QSWA18D008F support Cryptographic Discovery &amp; Inventory?<a class="headerlink" href="#which-products-in-the-april-2025-cdm-approved-products-list-apl-in-gsa-contract-47qswa18d008f-support-cryptographic-discovery-inventory" title="Link to this heading"></a></h3>
+<p>Because “cryptographic discovery and inventory” spans multiple technical layers (network traffic, endpoints, source code/SBOMs, and certificates), the <a class="reference external" href="https://www.carahsoft.com/buy/gsa-schedule-contracts/gsa-multiple-award-schedule-contract">relevant offerings on this schedule</a> break down into four functional categories:</p>
+<ul class="simple">
+<li><p>Dedicated Cryptographic &amp; Post-Quantum (PQC) Discovery: Vendors built specifically to locate cryptographic algorithms, keys, and quantum-vulnerable assets across enterprise environments, including QuSecure and SandboxAQ (often procured via Carahsoft partner ecosystems).</p></li>
+<li><p>Certificate Lifecycle &amp; Key Management (CLM/PKI): Platforms that continuously scan networks and endpoints to inventory TLS/SSL certificates, SSH keys, and cryptographic protocols, including Venafi (CyberArk), Entrust, Thales, DigiCert (via partner listings), and HashiCorp (Vault).</p></li>
+<li><p>Software Supply Chain &amp; Code/CBOM Scanners: Tools that inspect binaries, firmware, containers, and source code to inventory embedded cryptographic libraries and algorithms, including Sonatype, Sonar, Veracode, JFrog, Lineaje, NetRise, Manifest Cyber, and Eclypsium (firmware/hardware cryptography).</p></li>
+<li><p>Network, Endpoint &amp; Cloud Exposure Platforms: Broader security and observability platforms on the schedule that include TLS/cipher inspection, asset discovery, and cryptographic posture modules, such as Qualys, Tenable, Rapid7, Tanium, Wiz, ExtraHop, Corelight, Cisco, Palo Alto Networks, Fortinet, and IBM (Guardium Quantum Safe).</p></li>
+</ul>
 </section>
 <section id="what-are-some-existing-open-source-tools-that-can-be-used-for-cryptographic-inventorying">
 <h3>What are some existing open source tools that can be used for cryptographic inventorying?<a class="headerlink" href="#what-are-some-existing-open-source-tools-that-can-be-used-for-cryptographic-inventorying" title="Link to this heading"></a></h3>

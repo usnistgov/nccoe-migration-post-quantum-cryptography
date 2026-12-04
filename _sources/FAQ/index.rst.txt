@@ -58,6 +58,7 @@ Discovery and Inventory
 
 .. include:: /FAQ/whatiscryptoinventory.rst
 .. include:: /FAQ/auditlogs.rst
+.. include:: /FAQ/gsa47qswa18d008f.rst
 .. include:: /FAQ/whattools.rst
 .. include:: /FAQ/toolstostart.rst
 .. include:: /FAQ/cbom.rst
