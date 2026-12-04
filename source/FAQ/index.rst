@@ -23,7 +23,7 @@ Please contribute to the FAQ by using `this form <https://forms.gle/2mQEe97LrG3P
 
 If you have anything to further discuss, please contact us at `<mailto:applied-crypto-pqc@nist.gov>`_.
 
-**Last Updated:** December 3, 2026
+**Last Updated:** December 4, 2026
 
 -------------------------------
 Awareness and Preparation
@@ -32,25 +32,23 @@ Awareness and Preparation
 .. include:: /FAQ/whatispqc.rst
 .. include:: /FAQ/whatnccoepub.rst
 .. include:: /FAQ/nistpqcmigration.rst
-.. include:: /FAQ/whencrqc.rst
 .. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/mandates.rst
 .. include:: /FAQ/https_ca.rst
-.. include:: /FAQ/countrytimelines.rst
-.. include:: /FAQ/harvestnow.rst
 .. include:: /FAQ/whatcryptoagility.rst
-.. include:: /FAQ/mappings.rst
-.. include:: /FAQ/whatlanguage.rst
 .. include:: /FAQ/learnmore.rst
 .. include:: /FAQ/changedtarget.rst
 .. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/impactofcrqc.rst
+.. include:: /FAQ/harvestnow.rst
+.. include:: /FAQ/whencrqc.rst
+.. include:: /FAQ/countrytimelines.rst
 .. include:: /FAQ/whatsectorresources.rstgit
+.. include:: /FAQ/mappings.rst
+.. include:: /FAQ/whatlanguage.rst
 .. include:: /FAQ/exercises.rst
 .. include:: /FAQ/debt.rst
-.. include:: /FAQ/customermodel.rst
 .. include:: /FAQ/framedforceos.rst
-.. include:: /FAQ/listsofsupport.rst
 
 -------------------------------
 Discovery and Inventory
@@ -90,8 +88,10 @@ Migration Execution
 .. include:: /FAQ/whatpiv.rst
 .. include:: /FAQ/tlsguidance.rst
 .. include:: /FAQ/whatposts.rst
+.. include:: /FAQ/listsofsupport.rst
 .. include:: /FAQ/embeddedpqc.rst
 .. include:: /FAQ/whatishsm.rst
+.. include:: /FAQ/customermodel.rst
 .. include:: /FAQ/checkbrowser.rst
 .. include:: /FAQ/faqopenssh.rst
 .. include:: /FAQ/allinone.rst
