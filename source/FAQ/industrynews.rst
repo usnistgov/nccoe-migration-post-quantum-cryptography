@@ -1,5 +1,5 @@
-Where else for research, guidance and conversations related to migration to PQC?
-********************************************************************************
+What are some sites with research, guidance and conversations related to migration to PQC?
+******************************************************************************************
 
 `PQShield Latest news, research and events <https://pqshield.com/resources//>`_ 
 
