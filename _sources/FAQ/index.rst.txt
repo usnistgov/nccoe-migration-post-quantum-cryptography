@@ -42,6 +42,7 @@ Awareness and Preparation
 .. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/harvestnow.rst
 .. include:: /FAQ/whencrqc.rst
+.. include:: /FAQ/bonusquantumstuff.rst
 .. include:: /FAQ/countrytimelines.rst
 .. include:: /FAQ/whatsectorresources.rstgit
 .. include:: /FAQ/mappings.rst
