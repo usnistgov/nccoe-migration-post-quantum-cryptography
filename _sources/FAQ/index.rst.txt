@@ -32,10 +32,10 @@ Awareness and Preparation
 .. include:: /FAQ/whatispqc.rst
 .. include:: /FAQ/whatnccoepub.rst
 .. include:: /FAQ/nistpqcmigration.rst
-.. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/mandates.rst
 .. include:: /FAQ/learnmore.rst
 .. include:: /FAQ/changedtarget.rst
+.. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/whatcryptoagility.rst
 .. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/harvestnow.rst
@@ -113,7 +113,7 @@ Migration Testing
 .. include:: /FAQ/experimentation.rst
 .. include:: /FAQ/benchmarkarch.rst
 .. include:: /FAQ/federalreadiness.rst
-.. include:: /FAQ/freeonline.rst
+.. include:: /FAQ/freeonline.rstgit 
 
 -------------------------------
 Validation and Monitoring
