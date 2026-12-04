@@ -4,9 +4,8 @@ December 2, 2026, `NSA Advises Immediate Transition to Post-Quantum Cryptography
 
 December 2, 2026, `Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities, Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency <https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities>`_
 
-Is there a Joint Statement on Transition to PQC from industry?
-**************************************************************
-December 2, 2026, `Joint statement on transition to post-quantum cryptography from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography>`_
+December 3, 2026 `NIST Statement on Implications of Recent Research on Cryptographic Security <https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security>`_
+
 
 
 
