@@ -88,6 +88,7 @@ Migration Execution
 .. include:: /FAQ/whatpiv.rst
 .. include:: /FAQ/guidanceforengineers.rst
 .. include:: /FAQ/tlsguidance.rst
+.. include:: /FAQ/merkletreecerts.rst
 .. include:: /FAQ/whatposts.rst
 .. include:: /FAQ/listsofsupport.rst
 .. include:: /FAQ/migexpqctoday.rst
