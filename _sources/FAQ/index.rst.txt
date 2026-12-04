@@ -94,8 +94,6 @@ Migration Execution
 .. include:: /FAQ/embeddedpqc.rst
 .. include:: /FAQ/whatishsm.rst
 .. include:: /FAQ/customerledmodel.rst
-.. include:: /FAQ/checkbrowser.rst
-.. include:: /FAQ/faqopenssh.rst
 .. include:: /FAQ/allinone.rst
 .. include:: /FAQ/crqcreadylibraries.rst
 .. include:: /FAQ/adviceforuse.rst
@@ -108,6 +106,8 @@ Migration Testing
 
 .. include:: /FAQ/postquantumauthentication.rst
 .. include:: /FAQ/performanceprice.rst
+.. include:: /FAQ/checkbrowser.rst
+.. include:: /FAQ/faqopenssh.rst
 .. include:: /FAQ/ietf_projects_repository.rst
 .. include:: /FAQ/spiqeworkshop.rst
 .. include:: /FAQ/httpssecurecerts.rst
