@@ -31,7 +31,9 @@ Awareness and Preparation
 
 .. include:: /FAQ/whatispqc.rst
 .. include:: /FAQ/whatnccoepub.rst
-.. include:: /FAQ/mandates.rst
+.. include:: /FAQ/us_mandates.rst
+.. include:: /FAQ/us_advisory.rst
+.. include:: /FAQ/us_indusstryadvisory.rst
 .. include:: /FAQ/learnmore.rst
 .. include:: /FAQ/changedtarget.rst
 .. include:: /FAQ/whatgov.rst

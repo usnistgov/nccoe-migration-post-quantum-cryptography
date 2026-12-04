@@ -19,3 +19,5 @@ Is there guidance on where to start your migration to PQC?
 *   QRAMM Post-Quantum Cryptography Migration Checklist  `A Step-by-Step Guide for Your PQC Transition <https://qramm.org/toolkit/QRAMM_PQC_Migration_Checklist.pdf>`_ 
 
 *   Entrust `Post-Quantum Readiness Assessment <https://go.entrust.com/pq-self-assessment>`_ 
+
+*   Tenable `Assess your post-quantum readiness with Tenable One <https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one>`_

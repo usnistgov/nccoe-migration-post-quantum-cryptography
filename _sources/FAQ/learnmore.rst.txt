@@ -5,6 +5,8 @@ Where can I learn more about AI's impact on cryptography?
 
 `Initial Assessment of Anthropic’s Findings on Lattice Cryptography <https://cirg.org/statements/1/>`_
 
+`NIST Statement on Implications of Recent Research on Cryptographic Security <https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security>`_ December 3, 2026
+
 Can AI break encryption?
 ************************
 
