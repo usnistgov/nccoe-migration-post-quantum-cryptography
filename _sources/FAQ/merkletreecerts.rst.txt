@@ -11,4 +11,4 @@ Who is aiming to use Merkle Tree Certificates for post-quantum authentication on
 
 *   Cloudflare, `Keeping the Internet fast and secure: introducing Merkle Tree Certificates <https://blog.cloudflare.com/bootstrap-mtc/>`_ October 28, 2025
 
-*   'Apple's Certificate Transparency Log Program <https://github.com/apple/apple-root-program/blob/main/ct/ct-log-program.md>`_ November 5, 2026
+*   `Apple's Certificate Transparency Log Program <https://github.com/apple/apple-root-program/blob/main/ct/ct-log-program.md>`_ November 5, 2026
