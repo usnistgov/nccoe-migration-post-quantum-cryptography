@@ -9,4 +9,4 @@ The project team is now using NIST Cybersecurity White Papers to share progress 
 `NIST CSWP 48, Mappings of Migration to PQC Project Capabilities to Risk Framework <https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.48.ipd.pdf>`_
 `NIST CSWP 39, Considerations for Achieving Crypto Agility Strategies and Practices <https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.39.pdf>`_ .
 
-With regard to CSWP 48, what else can the Migration to PQC project map to support your cybersecurity and privacy risk governance quantum readiness needs?
+With regard to CSWP 48, what else can the Migration to PQC project gmap to support your cybersecurity and privacy risk governance quantum readiness needs?
