@@ -1,6 +1,7 @@
 Who has framed the migration to PQC challenge for executive leaders?
 ********************************************************************
 
+Michael Osborne's `Denial of PQC Migration Attacks <https://www.linkedin.com/pulse/denial-pqc-migration-attacks-michael-osborne-d2vde/?trackingId=c5qncCQwtquq7RcLQ6J2lw%3D%3D>`_ article (February 25, 2026) offers one perspective.
 
 Deloitte's `Cryptographic Resilience Community Profile <https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2026/deloitte-cryptographic-resilience-community.pdf>`_
 
