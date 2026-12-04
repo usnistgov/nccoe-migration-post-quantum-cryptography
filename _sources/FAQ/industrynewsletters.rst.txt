@@ -1,5 +1,9 @@
-Are there any industry newsletters focused on post-quantum cryptography?
-************************************************************************
+Where else for research, guidance and conversations related to migration to PQC?
+********************************************************************************
 
+`PQShield Latest news, research and events <https://pqshield.com/resources//>`_ 
 
-Yes. PQShield has a newsletter sign-up at the bottom of its `Post-Quantum Cryptography Companies <https://pqshield.com/post-quantum-cryptography-companies/>`_ webpage.
+`PQCA blog is a community-centered channel that showcases innovation, insights, and practical experiences across the post-quantum cryptography ecosystem <https://pqca.org/blog/>`_ 
+
+`Security Cryptography Whatever Podcast <https://securitycryptographywhatever.com/>`_
+ 
