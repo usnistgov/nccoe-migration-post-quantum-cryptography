@@ -34,19 +34,16 @@ Awareness and Preparation
 .. include:: /FAQ/nistpqcmigration.rst
 .. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/mandates.rst
-.. include:: /FAQ/https_ca.rst
-.. include:: /FAQ/whatcryptoagility.rst
 .. include:: /FAQ/learnmore.rst
 .. include:: /FAQ/changedtarget.rst
+.. include:: /FAQ/whatcryptoagility.rst
 .. include:: /FAQ/freeonline.rst
-.. include:: /FAQ/impactofcrqc.rst
 .. include:: /FAQ/harvestnow.rst
 .. include:: /FAQ/whencrqc.rst
 .. include:: /FAQ/countrytimelines.rst
 .. include:: /FAQ/whatsectorresources.rstgit
 .. include:: /FAQ/mappings.rst
 .. include:: /FAQ/whatlanguage.rst
-.. include:: /FAQ/exercises.rst
 .. include:: /FAQ/debt.rst
 .. include:: /FAQ/framedforceos.rst
 
@@ -70,10 +67,13 @@ Risk Assessment and Planning
 
 .. include:: /FAQ/whenstart.rst
 .. include:: /FAQ/changedtarget.rst
+.. include:: /FAQ/https_ca.rst
 .. include:: /FAQ/environmentreact.rst
+.. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/methodologies.rst
 .. include:: /FAQ/whattimeline.rst
 .. include:: /FAQ/processesorg.rst
+.. include:: /FAQ/exercises.rst
 .. include:: 'FAQ/tabeltop.rst
 .. include:: /FAQ/freescanner.rst
 .. include:: /FAQ/readinesssurveys.rst
@@ -86,9 +86,11 @@ Migration Execution
 .. include:: /FAQ/whatguidance.rst
 .. include:: /FAQ/whatnccoepub.rst
 .. include:: /FAQ/whatpiv.rst
+.. include:: /FAQ/impactofcrqc.rst
 .. include:: /FAQ/tlsguidance.rst
 .. include:: /FAQ/whatposts.rst
 .. include:: /FAQ/listsofsupport.rst
+.. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/embeddedpqc.rst
 .. include:: /FAQ/whatishsm.rst
 .. include:: /FAQ/customermodel.rst
@@ -111,6 +113,7 @@ Migration Testing
 .. include:: /FAQ/experimentation.rst
 .. include:: /FAQ/benchmarkarch.rst
 .. include:: /FAQ/federalreadiness.rst
+.. include:: /FAQ/freeonline.rst
 
 -------------------------------
 Validation and Monitoring
