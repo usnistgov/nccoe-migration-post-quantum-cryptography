@@ -35,6 +35,7 @@ Awareness and Preparation
 .. include:: /FAQ/whencrqc.rst
 .. include:: /FAQ/whatgov.rst
 .. include:: /FAQ/mandates.rst
+.. include:: /FAQ/https_ca.rst
 .. include:: /FAQ/countrytimelines.rst
 .. include:: /FAQ/harvestnow.rst
 .. include:: /FAQ/whatcryptoagility.rst

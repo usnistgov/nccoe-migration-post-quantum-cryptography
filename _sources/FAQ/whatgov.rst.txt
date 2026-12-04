@@ -1,5 +1,5 @@
-What U.S. government policies, memorandums, and standards discuss migration to PQC?
-***********************************************************************************
+Which U.S. government policies, memorandums, and standards discuss migration to PQC?
+************************************************************************************
 
 The U.S. government’s approach to migrating to PQC is designed to safeguard national security and critical infrastructure against future quantum threats.  
 
