@@ -5,6 +5,7 @@ Open source tools
 +++++++++++++++++++++
 
 *   `pqcscan <https://github.com/anvilsecure/pqcscan>`_ for scanning SSH and TLS servers
+*   `sslscan <https://github.com/rbsec/sslscan>`_ tests SSL/TLS enabled services to discover supported cipher suites
 *   `sslscan2 <https://github.com/rbsec/sslscan>`_ to test SSL/TLS enabled services to discover supported cipher suites
 *   `crt.sh <https://crt.sh/>`_ to find SSL/TLS certificates issued for specific domains or organizations
 *   `cyberzero PQC Edge Scanner <https://scan.cyberzero.io/>`_ to scan for PQC transition signals at the public edge of any domain
