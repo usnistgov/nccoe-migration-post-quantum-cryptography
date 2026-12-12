@@ -1,3 +1,8 @@
+Is there an initiative to define the language of PQC?
+*****************************************************
+
+*   The Plaintext Initiative, `Defining PQC Once and For All <https://plaintext-initiative.com>`_
+
 What are some other ways to describe migration to post-quantum cryptography?
 ****************************************************************************
 
