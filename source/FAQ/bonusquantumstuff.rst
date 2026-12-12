@@ -15,4 +15,4 @@ BONUS Knowledge: What is Quantum Sensing?
 
 BONUS Knowledge: What Is Quantum Cryptography? 
 
-*   `The rules of quantum physics could someday safeguard your data <https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography`_
+*   `The rules of quantum physics could someday safeguard your data <https://www.nist.gov/cybersecurity-and-privacy/what-quantum-cryptography>`_
