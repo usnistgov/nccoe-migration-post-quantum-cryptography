@@ -69,6 +69,7 @@ Risk Assessment and Planning
 .. include:: /FAQ/whenstart.rst
 .. include:: /FAQ/changedtarget.rst
 .. include:: /FAQ/https_ca.rst
+.. include:: /FAQ/root_certificates.rst
 .. include:: /FAQ/environmentreact.rst
 .. include:: /FAQ/freeonline.rst
 .. include:: /FAQ/methodologies.rst

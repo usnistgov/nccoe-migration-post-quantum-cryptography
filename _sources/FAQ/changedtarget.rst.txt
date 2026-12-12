@@ -9,5 +9,3 @@ Google `Supporting the U.S. government's guidance on post-quantum cryptography, 
 
 `IBM advances quantum-safe security as US officials call for faster action <https://www.ibm.com/think/news/ibm-advances-quantum-safe-security-nsa-post-quantum-cryptography>`_
 
-paloalto networks `The Mythos moment is coming for Cryptography. Get ready for what’s next <https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/>`_
-
