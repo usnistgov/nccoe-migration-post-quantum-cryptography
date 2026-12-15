@@ -445,7 +445,7 @@
 <p>This FAQ is not an exhaustive list and will be updated periodically.</p>
 <p>Please contribute to the FAQ by using <a class="reference external" href="https://forms.gle/2mQEe97LrG3P4vAN6">this form</a> to submit additional questions, answers, and suggestions.</p>
 <p>If you have anything to further discuss, please contact us at <a class="reference external" href="mailto:applied-crypto-pqc&#37;&#52;&#48;nist&#46;gov">mailto:applied-crypto-pqc<span>&#64;</span>nist<span>&#46;</span>gov</a>.</p>
-<p><strong>Last Updated:</strong> December 11, 2026</p>
+<p><strong>Last Updated:</strong> December 14, 2026</p>
 <section id="awareness-and-preparation">
 <h2>Awareness and Preparation<a class="headerlink" href="#awareness-and-preparation" title="Link to this heading"></a></h2>
 <section id="what-is-post-quantum-cryptography-pqc">
@@ -697,6 +697,18 @@ The aim of PQC is to develop encryption algorithms that remain secure against th
 </ul>
 <p>Related terms include <strong>cryptographic algorithm inventory</strong>, which focuses specifically on the algorithms in use, and <strong>cryptographic assets</strong>, which may include algorithms, keys, certificates, protocols, libraries, hardware security modules (HSMs), and other components that provide or depend on cryptographic protection.</p>
 <p>Maintaining a cryptographic inventory is an important step in quantum readiness because organizations cannot effectively prioritize or migrate cryptography that they have not identified .</p>
+<p>What is an approach for inventorying where cryptography is currently used?**************************************************************************</p>
+<p>Prioritize completing the identification of where algorithms are used that need to be replaced or hardened. This inventory gives every subsequent action a target list and helps prioritize the broadest-reach systems first.</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Enumerate internet-facing and internal systems that use cryptography, including TLS, IPsec, SSH, PKI/certificates, code signing, Wi-Fi, and identity credentials.</p></li>
+<li><p>Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).</p></li>
+<li><p>Flag systems with data needing long term protection that are mission critical, internet-facing, or widely depended on by others.</p></li>
+<li><p>Produce a simple list of products (make/model/patch level), owners, and where the algorithms are operationally used.</p></li>
+<li><p>Use this inventory to prioritize remediation of the flagged systems first.</p></li>
+</ul>
+</div></blockquote>
+<p>Source: <a class="reference external" href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">Immediate Actions to Push Toward Post-Quantum</a></p>
 </section>
 <section id="how-can-audit-logs-help-with-cryptographic-discovery-and-inventory">
 <h3>How can audit logs help with cryptographic discovery and inventory?<a class="headerlink" href="#how-can-audit-logs-help-with-cryptographic-discovery-and-inventory" title="Link to this heading"></a></h3>
@@ -799,6 +811,7 @@ Internal CA logs provide an authoritative ledger of internal trust issuance.</p>
 <h2>Risk Assessment and Planning<a class="headerlink" href="#risk-assessment-and-planning" title="Link to this heading"></a></h2>
 <section id="is-there-guidance-on-where-to-start-your-migration-to-pqc">
 <h3>Is there guidance on where to start your migration to PQC?<a class="headerlink" href="#is-there-guidance-on-where-to-start-your-migration-to-pqc" title="Link to this heading"></a></h3>
+<p>In Case of Q-Day, Break Glass, an <a class="reference external" href="https://www.aspendigital.org/report/q-day-break-glass-resources/">Aspen Digital project, that includes managed, accelerated, and emergency cryptographic migration plans with tangible steps to manage risks effectively, providing organizations with a suite of resources they need to become more cryptographically agile in the near- and long-term</a> published December 14, 2026.</p>
 <ul class="simple">
 <li><p><a class="reference external" href="https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography">EU PQC Workstream, A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography, 23 June 2025</a></p></li>
 <li><p>Canadian Forum for Digital Infrastructure Resilience (CFDIR), <a class="reference external" href="https://ised-isde.canada.ca/site/spectrum-management-telecommunications/sites/default/files/documents/Quantum-Readiness%20Best%20Practices%20-%20v04%20-%2010%20July%202024.pdf">Chapter Three of Canadian National Quantum-Readiness: Best Practices and Guidelines, version 04, July 2024</a></p></li>
