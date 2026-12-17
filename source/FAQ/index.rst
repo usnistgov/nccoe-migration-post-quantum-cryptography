@@ -23,7 +23,7 @@ Please contribute to the FAQ by using `this form <https://forms.gle/2mQEe97LrG3P
 
 If you have anything to further discuss, please contact us at `<mailto:applied-crypto-pqc@nist.gov>`_.
 
-**Last Updated:** December 16, 2026
+**Last Updated:** December 17, 2026
 
 -------------------------------
 Awareness and Preparation
@@ -90,6 +90,7 @@ Migration Execution
 .. include:: /FAQ/whatpiv.rst
 .. include:: /FAQ/guidanceforengineers.rst
 .. include:: /FAQ/tlsguidance.rst
+.. include:: /FAQ/qrclayerover.rst
 .. include:: /FAQ/dnssec.rst
 .. include:: /FAQ/liboqs.rst
 .. include:: /FAQ/merkletreecerts.rst
