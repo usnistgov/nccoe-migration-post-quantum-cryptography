@@ -27,21 +27,3 @@ p {
 .rst-content h6 {
   font-size: 105%;
 }
-
-.wy-menu-vertical a {
-  font-size: 100%;
-}
-
-.wy-menu-vertical header,
-.wy-menu-vertical p.caption {
-  font-size: 95%;
-}
-
-.wy-side-nav-search .project-title {
-  font-size: 160%;
-}
-
-
-.wy-menu-vertical a {
-  font-size: 105%;
-}
