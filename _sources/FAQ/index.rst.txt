@@ -91,6 +91,7 @@ Migration Execution
 .. include:: /FAQ/guidanceforengineers.rst
 .. include:: /FAQ/tlsguidance.rst
 .. include:: /FAQ/dnssec.rst
+.. include:: /FAQ/liboqs.rst
 .. include:: /FAQ/merkletreecerts.rst
 .. include:: /FAQ/whatposts.rst
 .. include:: /FAQ/listsofsupport.rst
