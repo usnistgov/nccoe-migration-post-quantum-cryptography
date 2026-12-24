@@ -94,6 +94,7 @@ Migration Execution
 .. include:: /FAQ/dnssec.rst
 .. include:: /FAQ/liboqs.rst
 .. include:: /FAQ/merkletreecerts.rst
+.. include:: /FAQ/mldsa_signing.rst
 .. include:: /FAQ/whatposts.rst
 .. include:: /FAQ/listsofsupport.rst
 .. include:: /FAQ/migexpqctoday.rst
