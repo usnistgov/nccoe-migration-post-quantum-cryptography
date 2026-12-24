@@ -6,6 +6,10 @@ December 2, 2026, `Joint Statement on Recent Advances in Cryptographic and Cyber
 
 December 3, 2026 `NIST Statement on Implications of Recent Research on Cryptographic Security <https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security>`_
 
+December 22, 2026 `Intelligence and Financial Services Lawmakers Push Financial Services Industry to Urgently Embrace Post-Quantum Cryptography <https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285>`_
+
+
+
 
 
 
