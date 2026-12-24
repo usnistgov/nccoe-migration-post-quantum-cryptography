@@ -23,7 +23,7 @@ Please contribute to the FAQ by using `this form <https://forms.gle/2mQEe97LrG3P
 
 If you have anything to further discuss, please contact us at `<mailto:applied-crypto-pqc@nist.gov>`_.
 
-**Last Updated:** December 17, 2026
+**Last Updated:** December 23, 2026
 
 -------------------------------
 Awareness and Preparation
