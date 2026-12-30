@@ -23,7 +23,7 @@ Please contribute to the FAQ by using `this form <https://forms.gle/2mQEe97LrG3P
 
 If you have anything to further discuss, please contact us at `<mailto:applied-crypto-pqc@nist.gov>`_.
 
-**Last Updated:** December 23, 2026
+**Last Updated:** December 30, 2026
 
 -------------------------------
 Awareness and Preparation
@@ -31,8 +31,8 @@ Awareness and Preparation
 
 .. include:: /FAQ/whatispqc.rst
 .. include:: /FAQ/whatnccoepub.rst
-.. include:: /FAQ/us_mandates.rst
 .. include:: /FAQ/us_advisory.rst
+.. include:: /FAQ/us_mandates.rst
 .. include:: /FAQ/us_indusstryadvisory.rst
 .. include:: /FAQ/learnmore.rst
 .. include:: /FAQ/changedtarget.rst
