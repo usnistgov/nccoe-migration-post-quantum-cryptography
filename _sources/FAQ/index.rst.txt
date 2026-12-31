@@ -23,7 +23,7 @@ Please contribute to the FAQ by using `this form <https://forms.gle/2mQEe97LrG3P
 
 If you have anything to further discuss, please contact us at `<mailto:applied-crypto-pqc@nist.gov>`_.
 
-**Last Updated:** December 30, 2026
+**Last Updated:** December 31, 2026
 
 -------------------------------
 Awareness and Preparation
@@ -129,11 +129,10 @@ Validation and Monitoring
 -------------------------------
 
 .. include:: /FAQ/whatfips.rst
-.. include:: /FAQ/whatfedramp.rst
 .. include:: /FAQ/cmvpdump.rst
 .. include:: /FAQ/niap_ccevs_pqc.rst
 .. include:: /FAQ/dow_atlas.rst
-
+.. include:: /FAQ/whatfedramp.rst
 
 .. |This graphic contains the logos for NIST and the NCCoE.| image:: images/Figure1.png
    :alt: This graphic contains the logos for NIST and the NCCoE.
