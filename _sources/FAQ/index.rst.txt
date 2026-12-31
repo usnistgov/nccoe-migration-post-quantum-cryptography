@@ -131,6 +131,8 @@ Validation and Monitoring
 .. include:: /FAQ/whatfips.rst
 .. include:: /FAQ/whatfedramp.rst
 .. include:: /FAQ/cmvpdump.rst
+.. include:: /FAQ/niap_ccevs_pqc.rst
+.. include:: /FAQ/dow_atlas.rst
 
 
 .. |This graphic contains the logos for NIST and the NCCoE.| image:: images/Figure1.png
